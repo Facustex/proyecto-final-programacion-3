@@ -1,0 +1,14 @@
+C:\Users\Facundo\source\repos\ProyectoFinalP3\ProyectoFinalP3\bin\Debug\ProyectoFinalP3.exe.config
+C:\Users\Facundo\source\repos\ProyectoFinalP3\ProyectoFinalP3\bin\Debug\ProyectoFinalP3.exe
+C:\Users\Facundo\source\repos\ProyectoFinalP3\ProyectoFinalP3\bin\Debug\ProyectoFinalP3.pdb
+C:\Users\Facundo\source\repos\ProyectoFinalP3\ProyectoFinalP3\obj\Debug\ProyectoFinalP3.csproj.AssemblyReference.cache
+C:\Users\Facundo\source\repos\ProyectoFinalP3\ProyectoFinalP3\obj\Debug\ProyectoFinalP3.FormLogin.resources
+C:\Users\Facundo\source\repos\ProyectoFinalP3\ProyectoFinalP3\obj\Debug\ProyectoFinalP3.Properties.Resources.resources
+C:\Users\Facundo\source\repos\ProyectoFinalP3\ProyectoFinalP3\obj\Debug\ProyectoFinalP3.csproj.GenerateResource.cache
+C:\Users\Facundo\source\repos\ProyectoFinalP3\ProyectoFinalP3\obj\Debug\ProyectoFinalP3.csproj.CoreCompileInputs.cache
+C:\Users\Facundo\source\repos\ProyectoFinalP3\ProyectoFinalP3\obj\Debug\ProyectoFinalP3.exe
+C:\Users\Facundo\source\repos\ProyectoFinalP3\ProyectoFinalP3\obj\Debug\ProyectoFinalP3.pdb
+C:\Users\Facundo\source\repos\ProyectoFinalP3\ProyectoFinalP3\obj\Debug\ProyectoFinalP3.exe.config
+C:\Users\Facundo\source\repos\ProyectoFinalP3\ProyectoFinalP3\obj\Debug\ProyectoFinalP3.FormMenuPrincipal.resources
+C:\Users\Facundo\source\repos\ProyectoFinalP3\ProyectoFinalP3\obj\Debug\ProyectoFinalP3.FormPacientes.resources
+C:\Users\Facundo\source\repos\ProyectoFinalP3\ProyectoFinalP3\obj\Debug\ProyectoFinalP3.FormPacientesABM.resources
